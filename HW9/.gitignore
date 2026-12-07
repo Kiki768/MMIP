@@ -1,0 +1,5 @@
+# 不上傳的檔案
+screenshots/
+.claude/
+workspace/cache/
+*.log
